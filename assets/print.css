@@ -1,0 +1,72 @@
+@page {
+    size: A4;
+    margin: 12mm 10mm;
+}
+
+* {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+html,
+body {
+    background: #fff;
+}
+
+.pf-wrap {
+    max-width: 100%;
+    padding-inline: 6mm;
+}
+
+.pf-top,
+.pf-post-toggle,
+.pf-skip,
+.pf-nav,
+.pf-actions {
+    display: none !important;
+}
+
+.pf-post,
+.pf-note-card,
+.pf-video-card,
+.pf-story,
+.pf-contact {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.pf-section,
+.pf-campaigns {
+    break-inside: auto;
+}
+
+.pf-panel {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.pf-video-thumb {
+    aspect-ratio: 1 / 1;
+}
+
+.pf-head,
+.pf-campaigns-head {
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+.pf-post-body {
+    break-inside: auto;
+}
+
+.pf-videos {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.pf-story-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.pf-post-art img {
+    max-width: 60%;
+}
