@@ -4,13 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>علاء فوزي — كاتب ومحرر محتوى</title>
-<meta name="description" content="علاء فوزي، كاتب ومحرر محتوى. أعمال من حملات رشاقة وفول تراك وبُن رشفة وسولو فارما وغيرها، مع نصوص المنشورات وفيديوهات بملايين المشاهدات.">
+<meta name="description" content="علاء فوزي، كاتب ومحرر محتوى بخمس سنوات خبرة: محتوى تطبيقات، سكريبتات فيديو، مقالات صحية، وحملات لـ14 عميلًا في وكالة ترابط. معرض أعمال وأرقام من الشغل.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="علاء فوزي — كاتب ومحرر محتوى">
 <meta property="og:description" content="أصنع محتوى إبداعيًا لعلامات لديها ما تقوله. نصوص من الحملات، وفيديوهات بملايين المشاهدات، وعملاء من الصحة والتجارة والتعليم.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230f3d33%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20font-size%3D%2240%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d8f16b%22%20font-family%3D%22sans-serif%22%3E%D8%B9%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+/* ---- v5: about, results, services, english, experience ---- */
+.pf-hero-meta{display:flex;align-items:center;gap:8px;margin-block-start:16px;font-size:13px;color:var(--pf-ink-2)}
+.pf-dot{width:8px;height:8px;border-radius:50%;background:#3aa76d;box-shadow:0 0 0 3px rgba(58,167,109,.18);flex:none}
+.pf-about-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:clamp(20px,3vw,40px);align-items:start}
+.pf-about-text p{font-size:15.5px;line-height:1.95;color:#2c3733;max-width:64ch}
+.pf-about-text p+p{margin-block-start:14px}
+.pf-about-side{background:var(--pf-paper);border:1px solid var(--pf-line);border-radius:18px;padding:20px 22px}
+.pf-side-label{font-size:12px;font-weight:600;color:var(--pf-green);margin-block-end:10px}
+.pf-facts{display:grid;gap:10px;margin-block-end:18px}
+.pf-facts li{font-size:13px;line-height:1.6;color:var(--pf-ink-2);display:flex;gap:8px;align-items:baseline}
+.pf-facts strong{font-family:var(--pf-display);font-size:16px;color:var(--pf-green);flex:none}
+.pf-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.16);border-radius:14px;overflow:hidden;margin-block:6px 24px}
+.pf-metrics li{background:var(--pf-green);padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.pf-metric-figure{font-family:var(--pf-display);font-size:clamp(19px,2.5vw,27px);font-weight:700;color:var(--pf-lime);line-height:1.25}
+.pf-metric-label{font-size:13px;line-height:1.65;color:rgba(255,255,255,.82)}
+.pf-case{border-block-start:1px solid rgba(255,255,255,.18);padding-block-start:20px}
+.pf-case h3{font-family:var(--pf-display);font-size:17px;color:#fff;margin-block-end:8px}
+.pf-case p{font-size:14px;line-height:1.9;color:rgba(255,255,255,.82);max-width:72ch}
+.pf-services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pf-services li{border:1px solid var(--pf-line);border-radius:16px;padding:20px;background:var(--pf-paper-2)}
+.pf-services h3{font-family:var(--pf-display);font-size:15.5px;line-height:1.5;margin-block-end:8px;color:var(--pf-green)}
+.pf-services p{font-size:13.5px;line-height:1.85;color:var(--pf-ink-2)}
+.pf-en{border:1px solid var(--pf-line);border-radius:18px;padding:clamp(20px,3vw,28px);background:var(--pf-paper-2)}
+.pf-en-meta{font-size:12.5px;color:var(--pf-ink-2);margin-block-end:14px}
+.pf-en-text p{font-size:15px;line-height:1.85;color:#2c3733;max-width:70ch}
+.pf-en-text p+p{margin-block-start:12px}
+.pf-timeline{display:grid;border-inline-start:2px solid var(--pf-line);padding-inline-start:22px;margin-block-start:4px;list-style:none;margin:0;padding-inline-start:22px}
+.pf-timeline li{padding-block-end:22px;position:relative}
+.pf-timeline li:last-child{padding-block-end:0}
+.pf-timeline li::before{content:'';position:absolute;inset-inline-start:-28px;inset-block-start:7px;width:10px;height:10px;border-radius:50%;background:var(--pf-lime);border:2px solid var(--pf-green)}
+.pf-tl-when{font-family:var(--pf-display);font-size:12.5px;font-weight:600;color:var(--pf-green)}
+.pf-tl-role{font-family:var(--pf-display);font-size:16px;line-height:1.6;margin-block:4px 6px}
+.pf-tl-what{font-size:14px;line-height:1.9;color:var(--pf-ink-2);max-width:68ch}
+.pf-edu{margin-block-start:18px;border:1px solid var(--pf-line);border-radius:16px;padding:18px 20px;background:var(--pf-paper)}
+.pf-edu h3{font-family:var(--pf-display);font-size:15px;margin-block-end:8px;color:var(--pf-green)}
+.pf-edu ul{display:grid;gap:6px}
+.pf-edu li{font-size:13.5px;line-height:1.8;color:var(--pf-ink-2)}
+.pf-contact-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-block-start:16px}
+.pf-contact-links a{color:#fff;font-size:14px;text-decoration:none;border-block-end:1px solid rgba(255,255,255,.35);padding-block-end:2px}
+.pf-contact-links a:hover{border-block-end-color:var(--pf-lime)}
+.pf-contact-note{margin-block-start:16px;font-size:13px;color:rgba(255,255,255,.7)}
+.pf-post-brief{font-size:13px;line-height:1.8;color:var(--pf-ink-2);padding-inline-start:10px;border-inline-start:2px solid var(--pf-lime)}
+@media (max-width:900px){.pf-about-grid{grid-template-columns:1fr}.pf-services{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.pf-services{grid-template-columns:1fr}.pf-metrics{grid-template-columns:1fr}}
+.pf-post-copy-label{font-size:11.5px;font-weight:600;color:var(--pf-green);margin-block-end:2px}
+@media print{
+@page{size:A4;margin:12mm}
+.pf-nav,.pf-skip,.pf-post-toggle,.pf-actions,.pf-btn,.pf-brand-mark{display:none!important}
+.pf-post-body[hidden]{display:grid!important}
+.pf-wrap{max-width:none;padding:0}
+.pf-hero{padding-block:0 8mm}
+.pf-section{padding-block:8mm}
+.pf-panel{margin-block:10mm}
+.pf-post,.pf-services li,.pf-timeline li,.pf-metrics li,.pf-en,.pf-edu,.pf-videos li,.pf-story-grid li{break-inside:avoid}
+.pf-post-body{break-inside:avoid}
+.pf a{text-decoration:none;color:inherit}
+}
+</style>
 </head>
 <body>
 <div class="pf" dir="rtl" lang="ar">
@@ -22,10 +81,12 @@
                 <span class="pf-brand-name">علاء فوزي</span>
             </a>
             <nav class="pf-nav" aria-label="التنقل في الصفحة">
-                <a href="#videos">الفيديوهات</a>
+                <a href="#about">النبذة</a>
+                <a href="#results">الأرقام</a>
+                <a href="#videos">الأعمال</a>
                 <a href="#writing">النصوص</a>
-                <a href="#clients">العملاء</a>
-                <a href="#scripts">السكريبتات</a>
+                <a href="#services">الخدمات</a>
+                <a href="#experience">الخبرة</a>
             </nav>
             <a class="pf-btn pf-btn-sm" href="mailto:alaafawzyessa@gmail.com">راسلني</a>
         </header>
@@ -35,6 +96,7 @@
                     <p class="pf-eyebrow">علاء فوزي · كاتب ومحرر محتوى</p>
                     <h1 id="pf-hero-title">أصنع محتوى إبداعيًا لعلامات لديها ما تقوله.</h1>
                     <p class="pf-lede">من المنتجات الرقمية والحملات إلى الحكايات التي تبقى في الذاكرة.</p>
+                    <p class="pf-hero-meta"><span class="pf-dot" aria-hidden="true"></span>متاح للعمل عن بُعد · خمس سنوات في كتابة المحتوى · المنوفية، مصر</p>
                     <div class="pf-proof">
                         <div class="pf-proof-item">
                             <span class="pf-proof-figure">17 مليون</span>
@@ -55,7 +117,7 @@
                     </div>
                     <div class="pf-actions">
                         <a class="pf-btn" href="#videos">شاهد الأعمال</a>
-                        <a class="pf-btn pf-btn-ghost" href="mailto:alaafawzyessa@gmail.com">راسلني على البريد</a>
+                        <a class="pf-btn pf-btn-ghost" href="https://drive.google.com/file/d/1PimivOraBD8tB9gXIwOU2LId9GyZFv5E/view" target="_blank" rel="noopener noreferrer">السيرة الذاتية (PDF)</a>
                     </div>
                     <ul class="pf-chips">
                         <li>ريلز</li>
@@ -64,6 +126,60 @@
                         <li>محتوى مواقع وملفات تعريفية</li>
                     </ul>
                     <p class="pf-proof-note">الأرقام مأخوذة من معرض الأعمال الأصلي؛ وأعداد المشاهدات تخص الفيديوهات المرتبطة بها في هذه الصفحة.</p>
+                </div>
+            </section>
+
+            <section class="pf-section" id="about" aria-labelledby="pf-about-title">
+                <div class="pf-head">
+                    <div class="pf-head-main">
+                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">00</span>· النبذة</p>
+                        <h2 id="pf-about-title">محتوى يبدأ من سؤال: ماذا تريد هذه العلامة أن تقول؟</h2>
+                    </div>
+                    <p class="pf-head-intro">خمس سنوات بين السكريبت والمقال والإشعار، وطبيب أسنان يكتب الصحة بدقة.</p>
+                </div>
+                <div class="pf-about-grid">
+                    <div class="pf-about-text">
+                        <p>أنا علاء فوزي، كاتب ومحرر محتوى من المنوفية. بدأت الكتابة في 2021 بسكريبتات برنامج رياضي، ثم انتقلت إلى محتوى السوشيال ميديا والحملات ومقالات الصحة ومحتوى التطبيقات.</p>
+                        <p>آخر محطة لي كانت مسؤول المحتوى الوحيد لتطبيق رشاقة في MadarSoft بين 2025 و2026: كتبت كل محتوى التطبيق وقنواته الاجتماعية، من الإشعارات اليومية إلى محتوى الإصدارات والتحديات. وقبلها في وكالة ترابط، كتبت لـ14 عميلًا في الطب والقانون وأكاديمية قرآن والعطور والعقارات.</p>
+                        <p>درست طب الأسنان في جامعة طنطا وتخرجت في 2024، ولهذا أكتب المحتوى الصحي بمراجعة أدق: أفهم المعلومة قبل أن أبسّطها، وأتحقق منها قبل أن تُنشر.</p>
+                    </div>
+                    <aside class="pf-about-side">
+                        <p class="pf-side-label">باختصار</p>
+                        <ul class="pf-facts">
+                            <li><strong>5</strong><span>سنوات في كتابة وصناعة المحتوى</span></li>
+                            <li><strong>+2,000</strong><span>إشعار كتبتها لتطبيق واحد</span></li>
+                            <li><strong>87</strong><span>مقالًا صحيًا راجعته قبل النشر</span></li>
+                            <li><strong>14</strong><span>عميلًا في وكالة واحدة</span></li>
+                        </ul>
+                        <p class="pf-side-label">أكتب بـ</p>
+                        <ul class="pf-chips">
+                            <li>العربية الفصحى</li>
+                            <li>المصرية</li>
+                            <li>سكريبت فيديو</li>
+                            <li>مقال وSEO</li>
+                            <li>WordPress</li>
+                        </ul>
+                    </aside>
+                </div>
+            </section>
+
+            <section class="pf-panel pf-panel-dark pf-results" id="results" aria-labelledby="pf-results-title">
+                <div class="pf-campaigns-head">
+                    <p class="pf-eyebrow">أرقام من الشغل</p>
+                    <h2 id="pf-results-title">ما تغيّر بعد المحتوى.</h2>
+                    <p class="pf-campaigns-lede">أرقام من سجل عملي في MadarSoft ووكالة ترابط، كما هي في سيرتي الذاتية. لا تقديرات.</p>
+                </div>
+                <ul class="pf-metrics">
+                    <li><span class="pf-metric-figure">+2,000</span><span class="pf-metric-label">إشعار كتبتها لتطبيق رشاقة، بمعدل 7 يوميًا</span></li>
+                    <li><span class="pf-metric-figure">3,000</span><span class="pf-metric-label">فتحة لأعلى إشعار في تاريخ التطبيق</span></li>
+                    <li><span class="pf-metric-figure">3.4×</span><span class="pf-metric-label">مشاركو تحدي Step Master مقارنة بالتحدي السابق</span></li>
+                    <li><span class="pf-metric-figure">+96%</span><span class="pf-metric-label">زيادة في مشاهدات شاشة التحدي داخل التطبيق</span></li>
+                    <li><span class="pf-metric-figure">2.5×</span><span class="pf-metric-label">مشاهدات ميتا الشهرية العضوية</span></li>
+                    <li><span class="pf-metric-figure">18,400</span><span class="pf-metric-label">متابعو تيك توك رشاقة، وكانوا 1,170</span></li>
+                </ul>
+                <div class="pf-case">
+                    <h3>تحدي Step Master</h3>
+                    <p>محتوى تحدي داخل التطبيق: 2,212 مشاركًا مقابل 651 في التحدي السابق، ومشاهدات شاشة التحدي ارتفعت 96%، والمستخدمون النشطون شهريًا زادوا 1.2% على أندرويد و2.6% على iOS. الأرقام من تقارير Firebase وGoogle Analytics التي كنت أتابعها بنفسي.</p>
                 </div>
             </section>
 
@@ -144,6 +260,7 @@
                     <p class="pf-post-format"><span class="pf-num">01</span>العودة إلى النشاط بعد الإجازات</p>
                     <h3 class="pf-post-title">رشاقة · تحدّي الـ30 يومًا</h3>
                     <p class="pf-post-excerpt">تتناول الحملة الشعور بالخمول بعد الإجازات، وتقدّم تحدّيًا لمدة 30 يومًا عبر تطبيق رشاقة للعودة إلى النشاط والإنتاجية.</p>
+                    <p class="pf-post-brief">الطلب: منشورات تعيد الجمهور إلى التطبيق بعد إجازات العيد.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-rashaqa-challenge" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-rashaqa-challenge" hidden>
                     <ul class="pf-bullets">
@@ -159,14 +276,17 @@
                     <p class="pf-post-format"><span class="pf-num">02</span>مزايا النظام في رسائل قصيرة</p>
                     <h3 class="pf-post-title">فول تراك · إدارة التوصيل</h3>
                     <p class="pf-post-excerpt">تركّز الرسائل على توفير الوقت وتحسين إدارة رحلات التوصيل.</p>
+                    <p class="pf-post-brief">الطلب: شرح مزايا نظام إدارة التوصيل في رسائل قصيرة.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-voltrak" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-voltrak" hidden>
+                    <p class="pf-post-copy-label">النص كما نُشر</p>
+                    <p>وقتك مفيش أغلى منه مع فولتراك.</p>
                     <ul class="pf-bullets">
-                        <li>تتبّع لحظي للسائقين كل خمس ثوانٍ.</li>
-                        <li>تنظيم الورديات بذكاء لتوضيح الرحلات وحسابها.</li>
-                        <li>إنشاء الرحلات وتوزيعها بطريقة أسرع.</li>
+                        <li>بنوفر تتبع لحظي للسواقين كل 5 ثواني عشان تعرف مكانهم بالظبط.</li>
+                        <li>بننظم الشيفتات بشكل ذكي يضمن إن كل رحلة محسوبة صح.</li>
+                        <li>بنسهل إنشاء الرحلات وتوزيعها بأسرع طريقة.</li>
                     </ul>
-                    <blockquote>توصيل أسرع، وفرنا وقت أكتر، ورضا عميل مضمون</blockquote>
+                    <blockquote><strong>النتيجة؟</strong> توصيل أسرع، وفرنا وقت أكتر، ورضا عميل مضمون.</blockquote>
                     <figure class="pf-post-art"><img src="assets/photos/voltrak.webp" alt="منشور فول تراك عن وقت التوصيل" loading="lazy"></figure>
                     </div>
                 </article>
@@ -174,6 +294,7 @@
                     <p class="pf-post-format"><span class="pf-num">03</span>منشورات ترويجية وهوية محلية</p>
                     <h3 class="pf-post-title">بُن رشفة · حكاية القهوة</h3>
                     <p class="pf-post-excerpt">يركّز المحتوى على النكهة الغنية والقهوة الأصيلة، ويتضمن المنشور عنوان المحل: طنطا · شارع سيجر · بجوار مدرسة الشهيد.</p>
+                    <p class="pf-post-brief">الطلب: منشور ترويجي لمحل قهوة محلي، بهوية مصرية.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-coffee" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-coffee" hidden>
                     <blockquote>شبيك لبيك، قهوتك بين إيديك</blockquote>
@@ -185,6 +306,7 @@
                     <p class="pf-post-format"><span class="pf-num">04</span>محتوى لعيادة الدكتور نمير عابدين</p>
                     <h3 class="pf-post-title">التوعية بصحة العيون</h3>
                     <p class="pf-post-excerpt">تتناول المواد التوعوية أثر مرض السكري على العين ومضاعفاته المحتملة، مع الدعوة إلى المتابعة المنتظمة مع الطبيب.</p>
+                    <p class="pf-post-brief">الطلب: محتوى توعوي لعيادة عيون، بمعلومة طبية دقيقة.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-eye-health" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-eye-health" hidden>
                     <p>وتضم موضوعات عن المياه البيضاء والليزك؛ من بينها تشبيه تشوش الرؤية بالطريق الضبابي ورسالة «متمشيش الطريق لوحدك». كما يعرّف المحتوى بالدكتور نمير عابدين بصفته استشاري طب وجراحة العيون والحاصل على زمالة كلية الجراحة الملكية في إدنبرة.</p>
@@ -196,6 +318,7 @@
                     <p class="pf-post-format"><span class="pf-num">05</span>سيروم، واقي شمس، وعناية بالشعر</p>
                     <h3 class="pf-post-title">سولو فارما · العناية بالبشرة والشعر</h3>
                     <p class="pf-post-excerpt">سيروم وايت مينز وايت: يعرض النص الأصلي تركيبة تحتوي على فيتامين ج بنسبة 10٪، وخلاصة العرقسوس والكولاجين والكافيار والجنكة بيلوبا.</p>
+                    <p class="pf-post-brief">الطلب: نصوص إعلانية لمنتجات عناية، بمكوّنات مذكورة بدقة.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-solo-pharma" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-solo-pharma" hidden>
                     <p>فاكسيلار صن سكرين: تشرح الحملة الجمع بين الفلاتر الكيميائية والفيزيائية للحماية من الأشعة فوق البنفسجية من النوعين أ وب، مع الإشارة إلى البانثينول والجلسرين.</p>
@@ -208,6 +331,7 @@
                     <p class="pf-post-format"><span class="pf-num">06</span>رسائل مساندة ومحتوى توعوي</p>
                     <h3 class="pf-post-title">الصحة النفسية والدعم</h3>
                     <p class="pf-post-excerpt">تؤكد إحدى الرسائل أن وجود شخص داعم بعد تجربة صعبة قد يساعد على رؤية الصورة الأوسع والتعامل مع الموقف، وتشجّع الجمهور على مشاركة طرق المساندة.</p>
+                    <p class="pf-post-brief">الطلب: رسائل توعية نفسية بلغة قريبة، بلا وصاية.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-mental-health" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-mental-health" hidden>
                     <p>ويعرض محتوى آخر أمثلة سلوكية مرتبطة بالوسواس القهري، مثل تكرار غسل اليدين أو الاستحمام أو تنظيف الأسنان، وتكرار تنظيف الأدوات المنزلية.</p>
@@ -219,6 +343,7 @@
                     <p class="pf-post-format"><span class="pf-num">07</span>التواصل يتجاوز ترجمة الكلمات</p>
                     <h3 class="pf-post-title">كليك ترانس · الترجمة والثقافة</h3>
                     <p class="pf-post-excerpt">تؤكد مادة كليك ترانس أن الترجمة تحتاج إلى مراعاة الفروق الثقافية؛ فالرسالة الدقيقة والحساسة للسياق تساعد على بناء الثقة، بينما قد يؤدي سوء التواصل إلى إضعافها.</p>
+                    <p class="pf-post-brief">الطلب: منشور لشركة ترجمة يشرح لماذا الثقافة جزء من الترجمة.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-clicktrans" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-clicktrans" hidden>
                     <p class="pf-tags">#الترجمة_الثقافية · #الدقة_مهمة · #كسر_الحواجز</p>
@@ -230,8 +355,15 @@
                     <p class="pf-post-format"><span class="pf-num">08</span>التغذية، شرب الماء، ونمط الحياة</p>
                     <h3 class="pf-post-title">رشاقة · محتوى الصحة والعادات</h3>
                     <p class="pf-post-excerpt">من نص الحملة: «الجزر مش الوحيد اللي بيحافظ على صحة عيوننا»؛ ويقدّم المحتوى أطعمة أخرى ضمن نظام غذائي متوازن، مع دعوة الجمهور لمشاركة الخضار المفضلة لديهم.</p>
+                    <p class="pf-post-brief">الطلب: محتوى موسمي عن الماء والعادات في الصيف.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-rashaqa-health" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-rashaqa-health" hidden>
+                    <p class="pf-post-copy-label">النص كما نُشر</p>
+                    <p>في حر الصيف، جسمك يحتاج الماء أكثر من أي وقت.</p>
+                    <p>الماء مش بس بيرطبك، هو سر النشاط، البشرة الصحية، والتركيز العالي. لما تهمل شرب الماء، ممكن تحس بتعب، صداع، أو حتى جفاف البشرة.</p>
+                    <p>لكن مع الزحمة والحر، كثير بننسى نشرب كفايتنا من الماء. هنا يأتي دور تطبيق رشاقة!</p>
+                    <p>رشاقة يذكرك تشرب الماء في الوقت المناسب، ويحسب لك احتياجك اليومي حسب وزنك ونشاطك.</p>
+                    <p>خلي جسمك رطب وصحي طول الصيف، وخلي رشاقة يهتم بيك حتى بأبسط التفاصيل.</p>
                     <p>وفي محتوى آخر، تذكّر الحملة بأهمية شرب الماء خلال الحر، وتعرض دور التطبيق في التذكير بشرب الماء وحساب الاحتياج اليومي بحسب الوزن والنشاط.</p>
                     <p class="pf-tags">#صيف_صحي · #تنبيه_المياه · #تطبيق_رشاقة · #تمارين_رياضية · #عادات_صحية</p>
                     </div>
@@ -240,6 +372,7 @@
                     <p class="pf-post-format"><span class="pf-num">09</span>محتوى رقمي وصفحات للشركات</p>
                     <h3 class="pf-post-title">المواقع والملفات التعريفية</h3>
                     <p class="pf-post-excerpt">يعرض الملف أيضًا نماذج لمحتوى المواقع والملفات التعريفية للشركات، ومنها صفحة وملف شركة السد الفضي للمقاولات العامة.</p>
+                    <p class="pf-post-brief">الطلب: نصوص تعريفية لموقع وملف شركة مقاولات.</p>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-websites" data-open-label="عرض النموذج" data-close-label="إغلاق"><span class="pf-post-toggle-label">عرض النموذج</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-websites" hidden>
                     <figure class="pf-post-art"><img src="assets/photos/websites.webp" alt="نموذج محتوى لموقع شركة" loading="lazy"></figure>
@@ -434,11 +567,116 @@
                 </div>
             </section>
 
-            <section class="pf-panel pf-panel-dark pf-contact" id="contact" aria-labelledby="pf-contact-title">
+            <section class="pf-section" id="services" aria-labelledby="pf-services-title">
+                <div class="pf-head">
+                    <div class="pf-head-main">
+                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">06</span>· الخدمات</p>
+                        <h2 id="pf-services-title">ما أكتبه لك</h2>
+                    </div>
+                    <p class="pf-head-intro">ستة أنواع من العمل، كل واحد له لغته وطوله ومكانه.</p>
+                </div>
+                <ul class="pf-services">
+                    <li>
+                        <h3>سكريبتات ريلز وفيديو قصير</h3>
+                        <p>من الفكرة إلى الهوك والخاتمة، بنبرة تناسب المنصة: تيك توك، إنستجرام، شورتس.</p>
+                    </li>
+                    <li>
+                        <h3>سكريبتات طويلة ومقالات فيديو</h3>
+                        <p>بنية سردية للحلقات والفيديوهات الطويلة، من البحث إلى نص جاهز للتصوير.</p>
+                    </li>
+                    <li>
+                        <h3>مقالات ومحتوى SEO</h3>
+                        <p>مقالات صحية وتعليمية مبنية على بحث، ومهيكلة للقراءة السريعة، بمراجعة طبية للمحتوى الصحي.</p>
+                    </li>
+                    <li>
+                        <h3>محتوى التطبيقات</h3>
+                        <p>إشعارات، رسائل داخل التطبيق، محتوى التحديثات، ووصف متجر التطبيقات.</p>
+                    </li>
+                    <li>
+                        <h3>محتوى المواقع والملفات التعريفية</h3>
+                        <p>صفحات «من نحن»، الخدمات، ونصوص التعريف بالشركات.</p>
+                    </li>
+                    <li>
+                        <h3>استراتيجية وتقويم تحريري</h3>
+                        <p>خطة محتوى شهرية، توزيع الرسائل على القنوات، وتحديد ما يُنشر ولماذا.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="pf-section" id="english" aria-labelledby="pf-english-title">
+                <div class="pf-head">
+                    <div class="pf-head-main">
+                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">07</span>· نموذج إنجليزي</p>
+                        <h2 id="pf-english-title" dir="ltr" style="text-align:start">When the client writes in English</h2>
+                    </div>
+                    <p class="pf-head-intro">عملي الأساسي بالعربية. هذا النموذج الوحيد بالإنجليزية، لشركة خدمات لغوية.</p>
+                </div>
+                <article class="pf-en">
+                    <p class="pf-en-meta">ClickTrans Language Solutions · منشور سوشيال ميديا</p>
+                    <div class="pf-en-text" dir="ltr" lang="en">
+                        <p>Cultural nuances matter in translation. Miscommunication can erode trust, and even lead to costly mistakes.</p>
+                        <p><strong>Did you know?</strong> In 2009, a $10 million deal fell through when a poorly translated business proposal offended the cultural values of the receiving party. Missteps like this remind us that language is more than just words: it's about culture, emotion, and connection.</p>
+                        <p>At ClickTrans Language Solutions, we ensure your message is accurate, culturally sensitive, and adapted to the context, helping you build trust instead of barriers.</p>
+                        <p>Let's get it right.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="pf-section" id="experience" aria-labelledby="pf-experience-title">
+                <div class="pf-head">
+                    <div class="pf-head-main">
+                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">08</span>· الخبرة</p>
+                        <h2 id="pf-experience-title">أين عملت، وماذا كتبت هناك</h2>
+                    </div>
+                    <p class="pf-head-intro">من البرنامج الرياضي إلى وكالة بـ14 عميلًا، إلى تطبيق بملايين المستخدمات والمستخدمين.</p>
+                </div>
+                <ol class="pf-timeline">
+                    <li>
+                        <p class="pf-tl-when">2025 – 2026</p>
+                        <h3 class="pf-tl-role">كاتب ومبدع محتوى · MadarSoft</h3>
+                        <p class="pf-tl-what">مسؤول المحتوى الوحيد لتطبيق رشاقة: نحو 25 قطعة شهريًا على السوشيال والتطبيق والموقع، وأكثر من 2,000 إشعار، ومحتوى الإصدارات والتحديات، ومراجعة 87 مقالًا صحيًا قبل النشر.</p>
+                    </li>
+                    <li>
+                        <p class="pf-tl-when">2024 – 2025</p>
+                        <h3 class="pf-tl-role">كاتب ومبدع محتوى · وكالة ترابط، طنطا</h3>
+                        <p class="pf-tl-what">محتوى 14 عميلًا في الطب والقانون وأكاديمية قرآن والنظارات والعقارات والعطور: استراتيجيات وتقويمات تحريرية، ومنشورات وسكريبتات ومواقع وملفات تعريفية.</p>
+                    </li>
+                    <li>
+                        <p class="pf-tl-when">2024</p>
+                        <h3 class="pf-tl-role">كاتب محتوى سوشيال ميديا · عيادة ألترا وايت لطب الأسنان</h3>
+                        <p class="pf-tl-what">منشورات وسكريبتات لخدمات العيادة، بلغة تفهمها المريض لا الطبيب.</p>
+                    </li>
+                    <li>
+                        <p class="pf-tl-when">2022</p>
+                        <h3 class="pf-tl-role">كاتب ومقدّم · Xsports، القاهرة</h3>
+                        <p class="pf-tl-what">كتابة وتقديم ريلز عن حكايات كرة القدم غير المعتادة، أحدها تجاوز 100 ألف مشاهدة على تيك توك.</p>
+                    </li>
+                    <li>
+                        <p class="pf-tl-when">2021 – 2022</p>
+                        <h3 class="pf-tl-role">كاتب سكريبتات · عمل حر</h3>
+                        <p class="pf-tl-what">سكريبتات لبرنامج رياضي، وبداية الطريق في الكتابة.</p>
+                    </li>
+                </ol>
+                <div class="pf-edu">
+                    <h3>الدراسة</h3>
+                    <ul>
+                        <li>بكالوريوس طب وجراحة الفم والأسنان · جامعة طنطا · 2024</li>
+                        <li>أكاديمية زاد · العلوم الشرعية · بتقدير 90%</li>
+                    </ul>
+                </div>
+            </section>
+
+<section class="pf-panel pf-panel-dark pf-contact" id="contact" aria-labelledby="pf-contact-title">
                 <div>
                     <p class="pf-eyebrow">للتواصل</p>
                     <h2 id="pf-contact-title">لديك حكاية تستحق أن تُروى؟</h2>
                     <p class="pf-contact-line">راسل علاء على <a href="mailto:alaafawzyessa@gmail.com" dir="ltr">alaafawzyessa@gmail.com</a>.</p>
+                    <ul class="pf-contact-links">
+                        <li><a href="https://drive.google.com/file/d/1PimivOraBD8tB9gXIwOU2LId9GyZFv5E/view" target="_blank" rel="noopener noreferrer">السيرة الذاتية (PDF)</a></li>
+                        <li><a href="https://drive.google.com/file/d/1-Sv1UmhZ8IQuUbltJG7DqwVi-gxxLtKr/view" target="_blank" rel="noopener noreferrer">ملف الأعمال (PDF)</a></li>
+                        <li><a href="https://www.linkedin.com/in/alaa-fawzy-10843725a" target="_blank" rel="noopener noreferrer">لينكدإن</a></li>
+                    </ul>
+                    <p class="pf-contact-note">متاح للعمل عن بُعد · المنوفية، مصر</p>
                 </div>
                 <a class="pf-btn pf-btn-lime" href="mailto:alaafawzyessa@gmail.com">راسل علاء</a>
             </section>
