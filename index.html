@@ -15,10 +15,9 @@
 /* ---- v5: about, results, services, english, experience ---- */
 .pf-hero-meta{display:flex;align-items:center;gap:8px;margin-block-start:16px;font-size:13px;color:var(--pf-ink-2)}
 .pf-dot{width:8px;height:8px;border-radius:50%;background:#3aa76d;box-shadow:0 0 0 3px rgba(58,167,109,.18);flex:none}
-.pf-about-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:clamp(20px,3vw,40px);align-items:start}
+.pf-about-grid{display:grid;grid-template-columns:1fr;gap:clamp(20px,3vw,40px);align-items:start}
 .pf-about-text p{font-size:15.5px;line-height:1.95;color:#2c3733;max-width:64ch}
 .pf-about-text p+p{margin-block-start:14px}
-.pf-about-side{background:var(--pf-paper);border:1px solid var(--pf-line);border-radius:18px;padding:20px 22px}
 .pf-side-label{font-size:12px;font-weight:600;color:var(--pf-green);margin-block-end:10px}
 .pf-facts{display:grid;gap:10px;margin-block-end:18px}
 .pf-facts li{font-size:13px;line-height:1.6;color:var(--pf-ink-2);display:flex;gap:8px;align-items:baseline}
@@ -61,11 +60,11 @@
 .pf-proof{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pf-post-art{margin-block:14px 4px}
 .pf-proof-figure{font-size:clamp(1.6rem,3vw,2.2rem)}
-.pf-video-plats{display:inline-flex;align-items:center;gap:6px}
-.pf-plat-fb{background:#1877f2;color:#fff!important;padding:2px 7px;border-radius:999px;font-weight:600}
+
+
 .pf-videos li>.pf-video-card{flex:1 1 auto}
-.pf-video-fb{display:inline-flex;align-items:center;justify-content:center;gap:4px;align-self:stretch;white-space:nowrap;margin-block-start:auto;padding:8px 6px;border-radius:999px;background:#1877f2;color:#fff;font-size:11px;font-weight:600;line-height:1.4;text-decoration:none;border:0}
-.pf-video-fb:hover{background:#0f63d6;color:#fff}
+
+
 @media print{
 @page{size:A4;margin:12mm}
 .pf-nav,.pf-skip,.pf-post-toggle,.pf-actions,.pf-btn,.pf-brand-mark{display:none!important}
@@ -145,15 +144,6 @@
                         <p>درست طب الأسنان في جامعة طنطا وتخرجت في 2024، ولهذا أكتب المحتوى الصحي بمراجعة أدق: أفهم المعلومة قبل أن أبسّطها، وأتحقق منها قبل أن تُنشر.</p>
                         <p>واشتغلت مع عملاء في السعودية والإمارات وقطر.</p>
                     </div>
-                    <aside class="pf-about-side">
-                        <p class="pf-side-label">باختصار</p>
-                        <ul class="pf-facts">
-                            <li><strong>5</strong><span>سنوات في كتابة وصناعة المحتوى</span></li>
-                            <li><strong>+2,000</strong><span>إشعار كتبتها لتطبيق واحد</span></li>
-                            <li><strong>87</strong><span>مقالًا صحيًا راجعته قبل النشر</span></li>
-                            <li><strong>14</strong><span>عميلًا في وكالة واحدة</span></li>
-                        </ul>
-                    </aside>
                 </div>
             </section>
 
@@ -185,7 +175,7 @@
                 <div class="pf-campaigns-head">
                     <p class="pf-eyebrow">01 — أبرز الحملات</p>
                     <h2 id="pf-videos-title">حكايات تصل إلى أبعد مدى.</h2>
-                    <p class="pf-campaigns-lede">نماذج من مقاطع الفيديو واسعة الانتشار لتطبيق رشاقة، إلى جانب موضوعات متنوعة من المحتوى. اضغط أي مقطع لمشاهدته على يوتيوب أو تيك توك. والمقاطع التي ظهرت كإعلانات ممولة على فيسبوك تجد تحتها رابط الإعلان نفسه في مكتبة إعلانات ميتا.</p>
+                    <p class="pf-campaigns-lede">نماذج من مقاطع الفيديو واسعة الانتشار لتطبيق رشاقة، إلى جانب موضوعات متنوعة من المحتوى. كل بطاقة منشور على منصته: اضغط المقطع لمشاهدته على يوتيوب أو تيك توك، واضغط بطاقة فيسبوك لفتح الإعلان نفسه في مكتبة إعلانات ميتا.</p>
                 </div>
                 <ul class="pf-videos">
                     <li>
@@ -203,33 +193,60 @@
                             <span class="pf-video-thumb">
                                 <img src="assets/photos/short-2.webp" alt="لقطة من فيديو رشاقة عن حساب السعرات والخطوات" loading="lazy">
                                 <span class="pf-video-play" aria-hidden="true">▶</span>
-                                <span class="pf-video-count"><strong>17 مليون</strong><span class="pf-video-plats"><em>يوتيوب</em><em class="pf-plat-fb">فيسبوك</em></span></span>
+                                <span class="pf-video-count"><strong>17 مليون</strong><em>يوتيوب</em></span>
                             </span>
                             <span class="pf-video-title">هل تعلم كم تحرق يومياً؟ رشاقة يحسب خطواتك وسعراتك بذكاء ويحولها إلى تقدم ملموس في خطتك الصحية.</span>
                         </a>
-                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1479819200260864" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">شاهد الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
                     </li>
                     <li>
                         <a class="pf-video-card" href="https://youtube.com/shorts/XLSIbNoaHQc" target="_blank" rel="noopener noreferrer" aria-label="14 مليون يوتيوب — الحل مع تطبيق رشاقة">
                             <span class="pf-video-thumb">
                                 <img src="assets/photos/short-3.webp" alt="لقطة من فيديو رشاقة" loading="lazy">
                                 <span class="pf-video-play" aria-hidden="true">▶</span>
-                                <span class="pf-video-count"><strong>14 مليون</strong><span class="pf-video-plats"><em>يوتيوب</em><em class="pf-plat-fb">فيسبوك</em></span></span>
+                                <span class="pf-video-count"><strong>14 مليون</strong><em>يوتيوب</em></span>
                             </span>
                             <span class="pf-video-title">الحل مع تطبيق رشاقة</span>
                         </a>
-                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1466792465005364" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">شاهد الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
                     </li>
                     <li>
                         <a class="pf-video-card" href="https://youtube.com/shorts/ywywUOdS9nc" target="_blank" rel="noopener noreferrer" aria-label="8 ملايين يوتيوب — صحن صغير = سعرات أكثر؟ الحقيقة اللي اكتشفتها مع رشاقة!">
                             <span class="pf-video-thumb">
                                 <img src="assets/photos/short-4.webp" alt="لقطة من فيديو رشاقة عن حجم الصحن والسعرات" loading="lazy">
                                 <span class="pf-video-play" aria-hidden="true">▶</span>
-                                <span class="pf-video-count"><strong>8 ملايين</strong><span class="pf-video-plats"><em>يوتيوب</em><em class="pf-plat-fb">فيسبوك</em></span></span>
+                                <span class="pf-video-count"><strong>8 ملايين</strong><em>يوتيوب</em></span>
                             </span>
                             <span class="pf-video-title">صحن صغير = سعرات أكثر؟ الحقيقة اللي اكتشفتها مع رشاقة!</span>
                         </a>
-                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1851120389524157" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">شاهد الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
+                    </li>
+                    <li>
+                        <a class="pf-video-card" href="https://www.facebook.com/ads/library/?id=1479819200260864" target="_blank" rel="noopener noreferrer" aria-label="إعلان فيسبوك — هل تعلم كم تحرق يومياً؟ رشاقة يحسب خطواتك وسعراتك بذكاء ويحولها إلى تقدم ملموس في خطتك الصحية. يفتح في مكتبة إعلانات ميتا">
+                            <span class="pf-video-thumb">
+                                <img src="assets/photos/short-2.webp" alt="لقطة من إعلان رشاقة على فيسبوك عن حساب السعرات والخطوات" loading="lazy">
+                                <span class="pf-video-play" aria-hidden="true">▶</span>
+                                <span class="pf-video-count"><strong>فيسبوك</strong><em>إعلان ممول</em></span>
+                            </span>
+                            <span class="pf-video-title">هل تعلم كم تحرق يومياً؟ رشاقة يحسب خطواتك وسعراتك بذكاء ويحولها إلى تقدم ملموس في خطتك الصحية.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="pf-video-card" href="https://www.facebook.com/ads/library/?id=1466792465005364" target="_blank" rel="noopener noreferrer" aria-label="إعلان فيسبوك — الحل مع تطبيق رشاقة يفتح في مكتبة إعلانات ميتا">
+                            <span class="pf-video-thumb">
+                                <img src="assets/photos/short-3.webp" alt="لقطة من إعلان رشاقة على فيسبوك" loading="lazy">
+                                <span class="pf-video-play" aria-hidden="true">▶</span>
+                                <span class="pf-video-count"><strong>فيسبوك</strong><em>إعلان ممول</em></span>
+                            </span>
+                            <span class="pf-video-title">الحل مع تطبيق رشاقة</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="pf-video-card" href="https://www.facebook.com/ads/library/?id=1851120389524157" target="_blank" rel="noopener noreferrer" aria-label="إعلان فيسبوك — صحن صغير = سعرات أكثر؟ الحقيقة اللي اكتشفتها مع رشاقة! يفتح في مكتبة إعلانات ميتا">
+                            <span class="pf-video-thumb">
+                                <img src="assets/photos/short-4.webp" alt="لقطة من إعلان رشاقة على فيسبوك عن حجم الصحن والسعرات" loading="lazy">
+                                <span class="pf-video-play" aria-hidden="true">▶</span>
+                                <span class="pf-video-count"><strong>فيسبوك</strong><em>إعلان ممول</em></span>
+                            </span>
+                            <span class="pf-video-title">صحن صغير = سعرات أكثر؟ الحقيقة اللي اكتشفتها مع رشاقة!</span>
+                        </a>
                     </li>
                     <li>
                         <a class="pf-video-card" href="https://www.tiktok.com/@xsportsmena/video/7162608105145011462" target="_blank" rel="noopener noreferrer" aria-label="4.6 ملايين مشاهدة على تيك توك، @xsportsmena">
@@ -325,48 +342,7 @@
                     </div>
                 </article>
                     <article class="pf-post">
-                    <p class="pf-post-format"><span class="pf-num">06</span>رسائل مساندة ومحتوى توعوي</p>
-                    <h3 class="pf-post-title">الصحة النفسية والدعم</h3>
-                    <p class="pf-post-excerpt">تؤكد إحدى الرسائل أن وجود شخص داعم بعد تجربة صعبة قد يساعد على رؤية الصورة الأوسع والتعامل مع الموقف، وتشجّع الجمهور على مشاركة طرق المساندة.</p>
-                    <p class="pf-post-brief">الطلب: رسائل توعية نفسية بلغة قريبة، بلا وصاية.</p>
-                    <figure class="pf-post-art"><img src="assets/photos/mental-health.webp" alt="منشور عن وجود شخص داعم بعد تجربة صعبة" loading="lazy"></figure>
-                    <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-mental-health" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
-                    <div class="pf-post-body" id="pf-post-mental-health" hidden>
-                    <p>ويعرض محتوى آخر أمثلة سلوكية مرتبطة بالوسواس القهري، مثل تكرار غسل اليدين أو الاستحمام أو تنظيف الأسنان، وتكرار تنظيف الأدوات المنزلية.</p>
-                    <p class="pf-note">تظهر ضمن قائمة العملاء الدكتورة رحاب مصطفى بصفتها معالجة نفسية.</p>
-                    </div>
-                </article>
-                    <article class="pf-post">
-                    <p class="pf-post-format"><span class="pf-num">07</span>التواصل يتجاوز ترجمة الكلمات</p>
-                    <h3 class="pf-post-title">كليك ترانس · الترجمة والثقافة</h3>
-                    <p class="pf-post-excerpt">تؤكد مادة كليك ترانس أن الترجمة تحتاج إلى مراعاة الفروق الثقافية؛ فالرسالة الدقيقة والحساسة للسياق تساعد على بناء الثقة، بينما قد يؤدي سوء التواصل إلى إضعافها.</p>
-                    <p class="pf-post-brief">الطلب: منشور لشركة ترجمة يشرح لماذا الثقافة جزء من الترجمة.</p>
-                    <figure class="pf-post-art"><img src="assets/photos/clicktrans.webp" alt="منشور كليك ترانس عن الحساسية الثقافية في الترجمة" loading="lazy"></figure>
-                    <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-clicktrans" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
-                    <div class="pf-post-body" id="pf-post-clicktrans" hidden>
-                    <p class="pf-tags">#الترجمة_الثقافية · #الدقة_مهمة · #كسر_الحواجز</p>
-                    <p class="pf-note">يذكر نص المنشور مثالًا عن تعثر صفقة بقيمة 10 ملايين دولار عام 2009 بسبب ترجمة لم تراعِ القيم الثقافية للطرف الآخر. أُدرج المثال كما ورد في مادة الملف.</p>
-                    </div>
-                </article>
-                    <article class="pf-post">
-                    <p class="pf-post-format"><span class="pf-num">08</span>التغذية، شرب الماء، ونمط الحياة</p>
-                    <h3 class="pf-post-title">رشاقة · محتوى الصحة والعادات</h3>
-                    <p class="pf-post-excerpt">من نص الحملة: «الجزر مش الوحيد اللي بيحافظ على صحة عيوننا»؛ ويقدّم المحتوى أطعمة أخرى ضمن نظام غذائي متوازن، مع دعوة الجمهور لمشاركة الخضار المفضلة لديهم.</p>
-                    <p class="pf-post-brief">الطلب: محتوى موسمي عن الماء والعادات في الصيف.</p>
-                    <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-rashaqa-health" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
-                    <div class="pf-post-body" id="pf-post-rashaqa-health" hidden>
-                    <p class="pf-post-copy-label">النص كما نُشر</p>
-                    <p>في حر الصيف، جسمك يحتاج الماء أكثر من أي وقت.</p>
-                    <p>الماء مش بس بيرطبك، هو سر النشاط، البشرة الصحية، والتركيز العالي. لما تهمل شرب الماء، ممكن تحس بتعب، صداع، أو حتى جفاف البشرة.</p>
-                    <p>لكن مع الزحمة والحر، كثير بننسى نشرب كفايتنا من الماء. هنا يأتي دور تطبيق رشاقة!</p>
-                    <p>رشاقة يذكرك تشرب الماء في الوقت المناسب، ويحسب لك احتياجك اليومي حسب وزنك ونشاطك.</p>
-                    <p>خلي جسمك رطب وصحي طول الصيف، وخلي رشاقة يهتم بيك حتى بأبسط التفاصيل.</p>
-                    <p>وفي محتوى آخر، تذكّر الحملة بأهمية شرب الماء خلال الحر، وتعرض دور التطبيق في التذكير بشرب الماء وحساب الاحتياج اليومي بحسب الوزن والنشاط.</p>
-                    <p class="pf-tags">#صيف_صحي · #تنبيه_المياه · #تطبيق_رشاقة · #تمارين_رياضية · #عادات_صحية</p>
-                    </div>
-                </article>
-                    <article class="pf-post">
-                    <p class="pf-post-format"><span class="pf-num">09</span>محتوى رقمي وصفحات للشركات</p>
+                    <p class="pf-post-format"><span class="pf-num">06</span>محتوى رقمي وصفحات للشركات</p>
                     <h3 class="pf-post-title">المواقع والملفات التعريفية</h3>
                     <p class="pf-post-excerpt">يعرض الملف أيضًا نماذج لمحتوى المواقع والملفات التعريفية للشركات، ومنها صفحة وملف شركة السد الفضي للمقاولات العامة.</p>
                     <p class="pf-post-brief">الطلب: نصوص تعريفية لموقع وملف شركة مقاولات.</p>
@@ -375,6 +351,15 @@
                     <div class="pf-post-body" id="pf-post-websites" hidden>
                     </div>
                 </article>
+                </div>
+            <div class="pf-academies">
+                    <h3>نماذج من أعمال الأكاديميات التعليمية</h3>
+                    <ul>
+                        <li><a href="https://luqmanacademy.net/%d8%af%d9%88%d8%b1%d8%a7%d8%aa-%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%b9%d9%86-%d8%a8%d9%8f%d8%b9%d8%af/" target="_blank" rel="noopener noreferrer">دورات تفسير القرآن عن بُعد · أكاديمية لقمان<span class="pf-arrow" aria-hidden="true">↗</span></a></li>
+                        <li><a href="https://luqmanacademy.net/%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%84%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84/" target="_blank" rel="noopener noreferrer">قصص القرآن الكريم للأطفال · أكاديمية لقمان<span class="pf-arrow" aria-hidden="true">↗</span></a></li>
+                        <li><a href="https://istiqamaacademy.net/%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%85%d9%81%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d9%81%d9%87%d9%85-%d9%88%d8%a7%d9%84%d8%aa%d9%88/" target="_blank" rel="noopener noreferrer">تعليم اللغة العربية · مفتاح الفهم والتواصل<span class="pf-arrow" aria-hidden="true">↗</span></a></li>
+                        <li><a href="https://istiqamaacademy.net/%d8%aa%d8%ad%d9%81%d9%8a%d8%b8-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af/" target="_blank" rel="noopener noreferrer">تحفيظ القرآن الكريم عن بُعد · أكاديمية استقامة<span class="pf-arrow" aria-hidden="true">↗</span></a></li>
+                    </ul>
                 </div>
             </section>
 
@@ -531,47 +516,12 @@
                 <p class="pf-scripts-note">وتتنوّع موضوعات الكتابة بين «زيرو؟»، و«كارثة الماراكانازو!»، و«ليه اللاعيبة بتحتفل بعد الأهداف؟»، و«كورة بلاستيك · أغرب الحكايات في تاريخ الكورة»، و«أكتر من مجرد لعبة؟»، إلى جانب عنوان «ألبير كامو · حارس المرمى اللي كسب نوبل في الأدب».</p>
             </section>
 
-            <section class="pf-section" id="ideas" aria-labelledby="pf-ideas-title">
-                <div class="pf-head">
-          <div class="pf-head-main">
-            <p class="pf-eyebrow"><span class="pf-eyebrow-num">05</span>من الحملات</p>
-            <h2>أفكار من مجالات مختلفة</h2>
-          </div>
-          <p class="pf-head-intro">نماذج قصيرة من نصوص الحملات، بجانب نماذج المواقع والأكاديميات.</p>
-        </div>
-                <div class="pf-notes-grid">
-                    <div class="pf-note-card pf-note-card--light">
-                        <span class="pf-note-label">الصحة</span>
-                        <p>الجزر مش الوحيد اللي بيحافظ على صحة عيوننا؛ فيه أكلات تانية مهمة لصحة العين.</p>
-                    </div>
-                    <div class="pf-note-card pf-note-card--light">
-                        <span class="pf-note-label">رشاقة</span>
-                        <p>تطبيق رشاقة يذكّرك تشرب الماء في الوقت المناسب، ويحسب احتياجك اليومي.</p>
-                    </div>
-                    <div class="pf-note-card pf-note-card--light">
-                        <span class="pf-note-label">القهوة</span>
-                        <p>شبيك لبيك قهوتك بين إيديك · محتوى بُن رشفة.</p>
-                    </div>
-                    <div class="pf-note-card pf-note-card--light">
-                        <span class="pf-note-label">متنوع</span>
-                        <p>التوعية بصحة العيون مع الدكتور نمير عابدين، وحملات العناية بالبشرة والشعر لشركة سولو فارما، والتوعية بالصحة النفسية، وسلسلة «كسر الحواجز»، ومقاطع الريلز والاسكريبتات الطويلة ومحتوى المواقع والملفات التعريفية للشركات والمقالات.</p>
-                    </div>
-                </div>
-                <div class="pf-academies">
-                    <h3>نماذج من أعمال الأكاديميات التعليمية</h3>
-                    <ul>
-                        <li><a href="https://luqmanacademy.net/%d8%af%d9%88%d8%b1%d8%a7%d8%aa-%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%b9%d9%86-%d8%a8%d9%8f%d8%b9%d8%af/" target="_blank" rel="noopener noreferrer">دورات تفسير القرآن عن بُعد · أكاديمية لقمان<span class="pf-arrow" aria-hidden="true">↗</span></a></li>
-                        <li><a href="https://luqmanacademy.net/%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%84%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84/" target="_blank" rel="noopener noreferrer">قصص القرآن الكريم للأطفال · أكاديمية لقمان<span class="pf-arrow" aria-hidden="true">↗</span></a></li>
-                        <li><a href="https://istiqamaacademy.net/%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d9%85%d9%81%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d9%81%d9%87%d9%85-%d9%88%d8%a7%d9%84%d8%aa%d9%88/" target="_blank" rel="noopener noreferrer">تعليم اللغة العربية · مفتاح الفهم والتواصل<span class="pf-arrow" aria-hidden="true">↗</span></a></li>
-                        <li><a href="https://istiqamaacademy.net/%d8%aa%d8%ad%d9%81%d9%8a%d8%b8-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af/" target="_blank" rel="noopener noreferrer">تحفيظ القرآن الكريم عن بُعد · أكاديمية استقامة<span class="pf-arrow" aria-hidden="true">↗</span></a></li>
-                    </ul>
-                </div>
-            </section>
+            
 
             <section class="pf-section" id="services" aria-labelledby="pf-services-title">
                 <div class="pf-head">
                     <div class="pf-head-main">
-                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">06</span>· الخدمات</p>
+                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">05</span>· الخدمات</p>
                         <h2 id="pf-services-title">ما أكتبه لك</h2>
                     </div>
                     <p class="pf-head-intro">سبعة أنواع من العمل، كل واحد له لغته وطوله ومكانه.</p>
@@ -611,7 +561,7 @@
             <section class="pf-section" id="english" aria-labelledby="pf-english-title">
                 <div class="pf-head">
                     <div class="pf-head-main">
-                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">07</span>· نموذج إنجليزي</p>
+                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">06</span>· نموذج إنجليزي</p>
                         <h2 id="pf-english-title" dir="ltr" style="text-align:start">When the client writes in English</h2>
                     </div>
                     <p class="pf-head-intro">عملي الأساسي بالعربية. هذا النموذج الوحيد بالإنجليزية، لشركة خدمات لغوية.</p>
@@ -630,7 +580,7 @@
             <section class="pf-section" id="experience" aria-labelledby="pf-experience-title">
                 <div class="pf-head">
                     <div class="pf-head-main">
-                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">08</span>· الخبرة</p>
+                        <p class="pf-eyebrow"><span class="pf-eyebrow-num">07</span>· الخبرة</p>
                         <h2 id="pf-experience-title">أين عملت، وماذا كتبت هناك</h2>
                     </div>
                     <p class="pf-head-intro">من البرنامج الرياضي إلى وكالة بـ14 عميلًا، إلى تطبيق بملايين المستخدمات والمستخدمين.</p>
