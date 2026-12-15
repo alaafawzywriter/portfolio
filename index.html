@@ -58,8 +58,13 @@
 @media (max-width:560px){.pf-services{grid-template-columns:1fr}.pf-metrics{grid-template-columns:1fr}}
 .pf-post-copy-label{font-size:11.5px;font-weight:600;color:var(--pf-green);margin-block-end:2px}
 .pf-videos li{flex-direction:column}
-.pf-video-fb{display:inline-flex;align-items:center;gap:4px;align-self:flex-start;margin-block-start:8px;font-size:12px;line-height:1.6;color:rgba(255,255,255,.72);text-decoration:none;border-block-end:1px solid rgba(255,255,255,.28);padding-block-end:2px}
-.pf-video-fb:hover{color:var(--pf-lime);border-block-end-color:var(--pf-lime)}
+.pf-proof{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pf-post-art{margin-block:14px 4px}
+.pf-proof-figure{font-size:clamp(1.6rem,3vw,2.2rem)}
+.pf-video-plats{display:inline-flex;align-items:center;gap:6px}
+.pf-plat-fb{background:#1877f2;color:#fff!important;padding:2px 7px;border-radius:999px;font-weight:600}
+.pf-video-fb{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin-block-start:10px;padding:8px 13px;border-radius:999px;background:#1877f2;color:#fff;font-size:12px;font-weight:600;line-height:1.4;text-decoration:none;border:0}
+.pf-video-fb:hover{background:#0f63d6;color:#fff}
 @media print{
 @page{size:A4;margin:12mm}
 .pf-nav,.pf-skip,.pf-post-toggle,.pf-actions,.pf-btn,.pf-brand-mark{display:none!important}
@@ -106,16 +111,8 @@
                             <span class="pf-proof-label">مشاهدة لفيديو واحد على يوتيوب</span>
                         </div>
                         <div class="pf-proof-item">
-                            <span class="pf-proof-figure">5</span>
-                            <span class="pf-proof-label">فيديوهات بملايين المشاهدات</span>
-                        </div>
-                        <div class="pf-proof-item">
                             <span class="pf-proof-figure">24</span>
                             <span class="pf-proof-label">عميلًا وعلامة تجارية</span>
-                        </div>
-                        <div class="pf-proof-item">
-                            <span class="pf-proof-figure">9</span>
-                            <span class="pf-proof-label">منشورات ونصوص من الحملات</span>
                         </div>
                     </div>
                     <div class="pf-actions">
@@ -153,14 +150,6 @@
                             <li><strong>+2,000</strong><span>إشعار كتبتها لتطبيق واحد</span></li>
                             <li><strong>87</strong><span>مقالًا صحيًا راجعته قبل النشر</span></li>
                             <li><strong>14</strong><span>عميلًا في وكالة واحدة</span></li>
-                        </ul>
-                        <p class="pf-side-label">أكتب بـ</p>
-                        <ul class="pf-chips">
-                            <li>العربية الفصحى</li>
-                            <li>المصرية</li>
-                            <li>سكريبت فيديو</li>
-                            <li>مقال وSEO</li>
-                            <li>WordPress</li>
                         </ul>
                     </aside>
                 </div>
@@ -212,33 +201,33 @@
                             <span class="pf-video-thumb">
                                 <img src="assets/photos/short-2.webp" alt="لقطة من فيديو رشاقة عن حساب السعرات والخطوات" loading="lazy">
                                 <span class="pf-video-play" aria-hidden="true">▶</span>
-                                <span class="pf-video-count"><strong>17 مليون</strong><em>يوتيوب</em></span>
+                                <span class="pf-video-count"><strong>17 مليون</strong><span class="pf-video-plats"><em>يوتيوب</em><em class="pf-plat-fb">فيسبوك</em></span></span>
                             </span>
                             <span class="pf-video-title">هل تعلم كم تحرق يومياً؟ رشاقة يحسب خطواتك وسعراتك بذكاء ويحولها إلى تقدم ملموس في خطتك الصحية.</span>
                         </a>
-                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1479819200260864" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
+                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1479819200260864" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">شاهد الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
                     </li>
                     <li>
                         <a class="pf-video-card" href="https://youtube.com/shorts/XLSIbNoaHQc" target="_blank" rel="noopener noreferrer" aria-label="14 مليون يوتيوب — الحل مع تطبيق رشاقة">
                             <span class="pf-video-thumb">
                                 <img src="assets/photos/short-3.webp" alt="لقطة من فيديو رشاقة" loading="lazy">
                                 <span class="pf-video-play" aria-hidden="true">▶</span>
-                                <span class="pf-video-count"><strong>14 مليون</strong><em>يوتيوب</em></span>
+                                <span class="pf-video-count"><strong>14 مليون</strong><span class="pf-video-plats"><em>يوتيوب</em><em class="pf-plat-fb">فيسبوك</em></span></span>
                             </span>
                             <span class="pf-video-title">الحل مع تطبيق رشاقة</span>
                         </a>
-                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1466792465005364" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
+                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1466792465005364" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">شاهد الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
                     </li>
                     <li>
                         <a class="pf-video-card" href="https://youtube.com/shorts/ywywUOdS9nc" target="_blank" rel="noopener noreferrer" aria-label="8 ملايين يوتيوب — صحن صغير = سعرات أكثر؟ الحقيقة اللي اكتشفتها مع رشاقة!">
                             <span class="pf-video-thumb">
                                 <img src="assets/photos/short-4.webp" alt="لقطة من فيديو رشاقة عن حجم الصحن والسعرات" loading="lazy">
                                 <span class="pf-video-play" aria-hidden="true">▶</span>
-                                <span class="pf-video-count"><strong>8 ملايين</strong><em>يوتيوب</em></span>
+                                <span class="pf-video-count"><strong>8 ملايين</strong><span class="pf-video-plats"><em>يوتيوب</em><em class="pf-plat-fb">فيسبوك</em></span></span>
                             </span>
                             <span class="pf-video-title">صحن صغير = سعرات أكثر؟ الحقيقة اللي اكتشفتها مع رشاقة!</span>
                         </a>
-                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1851120389524157" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
+                        <a class="pf-video-fb" href="https://www.facebook.com/ads/library/?id=1851120389524157" target="_blank" rel="noopener noreferrer" aria-label="نسخة الإعلان على فيسبوك في مكتبة إعلانات ميتا">شاهد الإعلان على فيسبوك <span aria-hidden="true">↗</span></a>
                     </li>
                     <li>
                         <a class="pf-video-card" href="https://www.tiktok.com/@xsportsmena/video/7162608105145011462" target="_blank" rel="noopener noreferrer" aria-label="4.6 ملايين مشاهدة على تيك توك، @xsportsmena">
@@ -267,6 +256,7 @@
                     <h3 class="pf-post-title">رشاقة · تحدّي الـ30 يومًا</h3>
                     <p class="pf-post-excerpt">تتناول الحملة الشعور بالخمول بعد الإجازات، وتقدّم تحدّيًا لمدة 30 يومًا عبر تطبيق رشاقة للعودة إلى النشاط والإنتاجية.</p>
                     <p class="pf-post-brief">الطلب: منشورات تعيد الجمهور إلى التطبيق بعد إجازات العيد.</p>
+                    <figure class="pf-post-art"><img src="assets/photos/rashaqa-challenge.webp" alt="منشور تحدي الثلاثين يومًا لتطبيق رشاقة" loading="lazy"></figure>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-rashaqa-challenge" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-rashaqa-challenge" hidden>
                     <ul class="pf-bullets">
@@ -275,7 +265,6 @@
                         <li>محتوى عن العادات الصحية، والتغذية المتوازنة والتمارين.</li>
                     </ul>
                     <blockquote>لو مش عايز تخسر شغلك، حمّل الأبلكيشن دلوقتي علشان تلحق تشترك في تحدي الشهر</blockquote>
-                    <figure class="pf-post-art"><img src="assets/photos/rashaqa-challenge.webp" alt="منشور تحدي الثلاثين يومًا لتطبيق رشاقة" loading="lazy"></figure>
                     </div>
                 </article>
                     <article class="pf-post">
@@ -283,6 +272,7 @@
                     <h3 class="pf-post-title">فول تراك · إدارة التوصيل</h3>
                     <p class="pf-post-excerpt">تركّز الرسائل على توفير الوقت وتحسين إدارة رحلات التوصيل.</p>
                     <p class="pf-post-brief">الطلب: شرح مزايا نظام إدارة التوصيل في رسائل قصيرة.</p>
+                    <figure class="pf-post-art"><img src="assets/photos/voltrak.webp" alt="منشور فول تراك عن وقت التوصيل" loading="lazy"></figure>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-voltrak" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-voltrak" hidden>
                     <p class="pf-post-copy-label">النص كما نُشر</p>
@@ -293,7 +283,6 @@
                         <li>بنسهل إنشاء الرحلات وتوزيعها بأسرع طريقة.</li>
                     </ul>
                     <blockquote><strong>النتيجة؟</strong> توصيل أسرع، وفرنا وقت أكتر، ورضا عميل مضمون.</blockquote>
-                    <figure class="pf-post-art"><img src="assets/photos/voltrak.webp" alt="منشور فول تراك عن وقت التوصيل" loading="lazy"></figure>
                     </div>
                 </article>
                     <article class="pf-post">
@@ -301,11 +290,11 @@
                     <h3 class="pf-post-title">بُن رشفة · حكاية القهوة</h3>
                     <p class="pf-post-excerpt">يركّز المحتوى على النكهة الغنية والقهوة الأصيلة، ويتضمن المنشور عنوان المحل: طنطا · شارع سيجر · بجوار مدرسة الشهيد.</p>
                     <p class="pf-post-brief">الطلب: منشور ترويجي لمحل قهوة محلي، بهوية مصرية.</p>
+                    <figure class="pf-post-art"><img src="assets/photos/coffee.webp" alt="منشور بُن رشفة عن القهوة التركي" loading="lazy"></figure>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-coffee" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-coffee" hidden>
                     <blockquote>شبيك لبيك، قهوتك بين إيديك</blockquote>
                     <p class="pf-tags">#بن_رشفة · #قهوة_تركي · #طعم_الأصالة · #جرّب_الفرق</p>
-                    <figure class="pf-post-art"><img src="assets/photos/coffee.webp" alt="منشور بُن رشفة عن القهوة التركي" loading="lazy"></figure>
                     </div>
                 </article>
                     <article class="pf-post">
@@ -313,11 +302,11 @@
                     <h3 class="pf-post-title">التوعية بصحة العيون</h3>
                     <p class="pf-post-excerpt">تتناول المواد التوعوية أثر مرض السكري على العين ومضاعفاته المحتملة، مع الدعوة إلى المتابعة المنتظمة مع الطبيب.</p>
                     <p class="pf-post-brief">الطلب: محتوى توعوي لعيادة عيون، بمعلومة طبية دقيقة.</p>
+                    <figure class="pf-post-art"><img src="assets/photos/eye-clinic.webp" alt="منشور توعوي عن أثر السكر على العين" loading="lazy"></figure>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-eye-health" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-eye-health" hidden>
                     <p>وتضم موضوعات عن المياه البيضاء والليزك؛ من بينها تشبيه تشوش الرؤية بالطريق الضبابي ورسالة «متمشيش الطريق لوحدك». كما يعرّف المحتوى بالدكتور نمير عابدين بصفته استشاري طب وجراحة العيون والحاصل على زمالة كلية الجراحة الملكية في إدنبرة.</p>
                     <p class="pf-note">تعرّف هذه البطاقة بما ورد في محتوى الحملة الأصلية؛ وللاستشارات الطبية يُرجى الرجوع إلى مختص.</p>
-                    <figure class="pf-post-art"><img src="assets/photos/eye-clinic.webp" alt="منشور توعوي عن أثر السكر على العين" loading="lazy"></figure>
                     </div>
                 </article>
                     <article class="pf-post">
@@ -325,12 +314,12 @@
                     <h3 class="pf-post-title">سولو فارما · العناية بالبشرة والشعر</h3>
                     <p class="pf-post-excerpt">سيروم وايت مينز وايت: يعرض النص الأصلي تركيبة تحتوي على فيتامين ج بنسبة 10٪، وخلاصة العرقسوس والكولاجين والكافيار والجنكة بيلوبا.</p>
                     <p class="pf-post-brief">الطلب: نصوص إعلانية لمنتجات عناية، بمكوّنات مذكورة بدقة.</p>
+                    <figure class="pf-post-art"><img src="assets/photos/solo-pharma.webp" alt="منشور سولو فارما لسيروم وايت مينز وايت" loading="lazy"></figure>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-solo-pharma" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-solo-pharma" hidden>
                     <p>فاكسيلار صن سكرين: تشرح الحملة الجمع بين الفلاتر الكيميائية والفيزيائية للحماية من الأشعة فوق البنفسجية من النوعين أ وب، مع الإشارة إلى البانثينول والجلسرين.</p>
                     <p>لوشن بير فاست: تتناول الحملة تساقط الشعر، وتذكر الكافيين والجينسنغ والأرجان والثوم والبانثينول وفيتامين ب وزيت شجرة الشاي.</p>
                     <p class="pf-note">المكوّنات والعبارات هنا من نصوص إعلانية واردة في الملف الأصلي، وليست توصية طبية أو ضمانًا لنتيجة.</p>
-                    <figure class="pf-post-art"><img src="assets/photos/solo-pharma.webp" alt="منشور سولو فارما لسيروم وايت مينز وايت" loading="lazy"></figure>
                     </div>
                 </article>
                     <article class="pf-post">
@@ -338,11 +327,11 @@
                     <h3 class="pf-post-title">الصحة النفسية والدعم</h3>
                     <p class="pf-post-excerpt">تؤكد إحدى الرسائل أن وجود شخص داعم بعد تجربة صعبة قد يساعد على رؤية الصورة الأوسع والتعامل مع الموقف، وتشجّع الجمهور على مشاركة طرق المساندة.</p>
                     <p class="pf-post-brief">الطلب: رسائل توعية نفسية بلغة قريبة، بلا وصاية.</p>
+                    <figure class="pf-post-art"><img src="assets/photos/mental-health.webp" alt="منشور عن وجود شخص داعم بعد تجربة صعبة" loading="lazy"></figure>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-mental-health" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-mental-health" hidden>
                     <p>ويعرض محتوى آخر أمثلة سلوكية مرتبطة بالوسواس القهري، مثل تكرار غسل اليدين أو الاستحمام أو تنظيف الأسنان، وتكرار تنظيف الأدوات المنزلية.</p>
                     <p class="pf-note">تظهر ضمن قائمة العملاء الدكتورة رحاب مصطفى بصفتها معالجة نفسية.</p>
-                    <figure class="pf-post-art"><img src="assets/photos/mental-health.webp" alt="منشور عن وجود شخص داعم بعد تجربة صعبة" loading="lazy"></figure>
                     </div>
                 </article>
                     <article class="pf-post">
@@ -350,11 +339,11 @@
                     <h3 class="pf-post-title">كليك ترانس · الترجمة والثقافة</h3>
                     <p class="pf-post-excerpt">تؤكد مادة كليك ترانس أن الترجمة تحتاج إلى مراعاة الفروق الثقافية؛ فالرسالة الدقيقة والحساسة للسياق تساعد على بناء الثقة، بينما قد يؤدي سوء التواصل إلى إضعافها.</p>
                     <p class="pf-post-brief">الطلب: منشور لشركة ترجمة يشرح لماذا الثقافة جزء من الترجمة.</p>
+                    <figure class="pf-post-art"><img src="assets/photos/clicktrans.webp" alt="منشور كليك ترانس عن الحساسية الثقافية في الترجمة" loading="lazy"></figure>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-clicktrans" data-open-label="المنشور كامل" data-close-label="إغلاق"><span class="pf-post-toggle-label">المنشور كامل</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-clicktrans" hidden>
                     <p class="pf-tags">#الترجمة_الثقافية · #الدقة_مهمة · #كسر_الحواجز</p>
                     <p class="pf-note">يذكر نص المنشور مثالًا عن تعثر صفقة بقيمة 10 ملايين دولار عام 2009 بسبب ترجمة لم تراعِ القيم الثقافية للطرف الآخر. أُدرج المثال كما ورد في مادة الملف.</p>
-                    <figure class="pf-post-art"><img src="assets/photos/clicktrans.webp" alt="منشور كليك ترانس عن الحساسية الثقافية في الترجمة" loading="lazy"></figure>
                     </div>
                 </article>
                     <article class="pf-post">
@@ -379,9 +368,9 @@
                     <h3 class="pf-post-title">المواقع والملفات التعريفية</h3>
                     <p class="pf-post-excerpt">يعرض الملف أيضًا نماذج لمحتوى المواقع والملفات التعريفية للشركات، ومنها صفحة وملف شركة السد الفضي للمقاولات العامة.</p>
                     <p class="pf-post-brief">الطلب: نصوص تعريفية لموقع وملف شركة مقاولات.</p>
+                    <figure class="pf-post-art"><img src="assets/photos/websites.webp" alt="نموذج محتوى لموقع شركة" loading="lazy"></figure>
                     <button type="button" class="pf-post-toggle" aria-expanded="false" aria-controls="pf-post-websites" data-open-label="عرض النموذج" data-close-label="إغلاق"><span class="pf-post-toggle-label">عرض النموذج</span><span class="pf-post-sign" aria-hidden="true">+</span></button>
                     <div class="pf-post-body" id="pf-post-websites" hidden>
-                    <figure class="pf-post-art"><img src="assets/photos/websites.webp" alt="نموذج محتوى لموقع شركة" loading="lazy"></figure>
                     </div>
                 </article>
                 </div>
@@ -579,9 +568,17 @@
                         <p class="pf-eyebrow"><span class="pf-eyebrow-num">06</span>· الخدمات</p>
                         <h2 id="pf-services-title">ما أكتبه لك</h2>
                     </div>
-                    <p class="pf-head-intro">ستة أنواع من العمل، كل واحد له لغته وطوله ومكانه.</p>
+                    <p class="pf-head-intro">سبعة أنواع من العمل، كل واحد له لغته وطوله ومكانه.</p>
                 </div>
                 <ul class="pf-services">
+                    <li>
+                        <h3>خطط المحتوى</h3>
+                        <p>خطة مكتوبة قبل التنفيذ: الجمهور، والرسائل الأساسية، والزوايا التي تُبنى عليها المنشورات.</p>
+                    </li>
+                    <li>
+                        <h3>الكالندر الشهري للمحتوى</h3>
+                        <p>تقويم شهري يوزّع المنشورات على الأيام والقنوات، ويحدّد ما يُنشر ولماذا، ومساحة للحملات الموسمية.</p>
+                    </li>
                     <li>
                         <h3>سكريبتات ريلز وفيديو قصير</h3>
                         <p>من الفكرة إلى الهوك والخاتمة، بنبرة تناسب المنصة: تيك توك، إنستجرام، شورتس.</p>
@@ -601,10 +598,6 @@
                     <li>
                         <h3>محتوى المواقع والملفات التعريفية</h3>
                         <p>صفحات «من نحن»، الخدمات، ونصوص التعريف بالشركات.</p>
-                    </li>
-                    <li>
-                        <h3>استراتيجية وتقويم تحريري</h3>
-                        <p>خطة محتوى شهرية، توزيع الرسائل على القنوات، وتحديد ما يُنشر ولماذا.</p>
                     </li>
                 </ul>
             </section>
@@ -689,10 +682,9 @@
         </main>
         <footer class="pf-foot">
             <p class="pf-foot-name">علاء فوزي · كاتب ومحرر محتوى</p>
-            <p class="pf-foot-note">علاء وليس آلاء 😀</p>
         </footer>
     </div>
 </div>
 <script src="assets/site.js" defer></script>
 </body>
-</html>
+                    </html>
